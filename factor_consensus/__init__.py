@@ -12,3 +12,8 @@ from .credible_set import credible_set as credible_set
 from .model_mixture import mixture as mixture
 from .observation_policy import value_of_observation as value_of_observation
 from .chain_prediction import predict as predict
+from .bounded_posterior import bounded_posterior as bounded_posterior
+from .inference_plan import EliminationStep as EliminationStep
+from .inference_plan import FactorBudgetExceeded as FactorBudgetExceeded
+from .inference_plan import InferencePlan as InferencePlan
+from .optimal_order import SearchBudgetExceeded as SearchBudgetExceeded
